@@ -12,28 +12,28 @@ STORE = f"https://apps.apple.com/app/id{APP_ID}"
 PAGES = {
     "index.html": dict(
         title="Brillion: the daily trivia dive",
-        desc="Six prompts a day. Name the answer nobody else thinks of. Duel your friends on Brillion for iPhone.",
+        desc="Seven prompts a day. Name the answer nobody else thinks of. Duel your friends on Brillion for iPhone.",
         image="og-link.png", url=BASE + "/",
-        lead="Six prompts a day. Name the answer nobody else thinks of.",
+        lead="Seven prompts a day. Name the answer nobody else thinks of.",
     ),
     # Served with HTTP 404 for /d/CODE and /f/CODE. Apple's LinkPresentation (iMessage) ignores
     # non-2xx pages, so these tags only help scrapers that accept a 404 body.
     "404.html": dict(
         title="You've been challenged on Brillion",
-        desc="A friend sent you a Brillion duel. Six trivia prompts: name the answer nobody else thinks of.",
+        desc="A friend sent you a Brillion duel. Seven trivia prompts: name the answer nobody else thinks of.",
         image="og-link.png", url=None,
-        lead="Six prompts a day. Name the answer nobody else thinks of.",
+        lead="Seven prompts a day. Name the answer nobody else thinks of.",
     ),
     # Served with HTTP 200 for /d/?c=CODE and /d/#CODE.
     "d/index.html": dict(
         title="You've been challenged to a Brillion duel",
-        desc="Same six trivia prompts, head to head. Name the answers nobody else thinks of and beat your friend.",
+        desc="Same seven trivia prompts, head to head. Name the answers nobody else thinks of and beat your friend.",
         image="og-duel.png", url=None,
         lead="You've been challenged to a Brillion duel.",
     ),
     "f/index.html": dict(
         title="Join me on Brillion",
-        desc="Your friend wants to dive with you. Six trivia prompts a day, a friends leaderboard, and duels.",
+        desc="Your friend wants to dive with you. Seven trivia prompts a day, a friends leaderboard, and duels.",
         image="og-invite.png", url=None,
         lead="A friend wants to dive with you on Brillion.",
     ),
